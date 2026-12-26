@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+# Tokens, the database and reports stay on this machine
+data/
